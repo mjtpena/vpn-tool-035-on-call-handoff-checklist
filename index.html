@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Generate and track a high-quality on-call handoff checklist in-browser." />
+  <title>On-call Handoff Checklist</title>
+  <link rel="stylesheet" href="./assets/tool.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="topbar">
+      <a href="./">&larr; Back to Local Tools</a>
+      <span class="badge">Operations</span>
+    </div>
+
+    <div class="card">
+      <h1 id="tool-title"></h1>
+      <p class="subtitle" id="tool-description"></p>
+      <div id="app"></div>
+    </div>
+
+    <div class="footer-note">Static browser utility for VPN-restricted environments (no installation required).</div>
+  </div>
+
+  <script>
+    window.TOOL_CONFIG = {"title": "On-call Handoff Checklist", "description": "Generate and track a high-quality on-call handoff checklist in-browser.", "category": "Operations", "type": "checklist", "sections": [{"name": "Initial response", "items": [{"text": "Incident commander assigned", "required": true}, {"text": "Severity and impact declared", "required": true}, {"text": "Customer and business impact captured", "required": true}, {"text": "Open risks summarized", "required": true}, {"text": "Pending mitigations acknowledged by next owner", "required": true}]}, {"name": "Coordination", "items": [{"text": "War room cadence established", "required": true}, {"text": "Action log with timestamps maintained", "required": true}, {"text": "Dependencies and owners identified", "required": true}]}, {"name": "Recovery and closure", "items": [{"text": "Recovery validation completed", "required": true}, {"text": "Follow-up actions created with owners", "required": true}, {"text": "Post-incident review scheduled", "required": true}]}]};
+  </script>
+  <script src="./assets/tool-core.js"></script>
+</body>
+</html>
